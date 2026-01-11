@@ -1,0 +1,10 @@
+[project]
+name = "nmaplite"
+version = "0.2.0"
+description = "A small nmap-like TCP connect scanner in Python (asyncio)."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+nmaplite = "nmaplite.cli:main"
